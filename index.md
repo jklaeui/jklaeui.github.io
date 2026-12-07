@@ -85,15 +85,20 @@ Labor Economics (June 2023)</em></span></p>
 
 <p><button class="show-button" onclick="toggleAbstract('abstract_genai')">Show abstract</button></p>
 <div id="abstract_genai" class="abstract">
-  We study the impact of generative artificial intelligence on unemployment using detailed register data from
-  the Swiss unemployment insurance system including information on occupation, industry, education, and past
-  wages. We combine established occupation-level AI exposure measures from the literature with new measures of
-  firm AI usage from a survey at the industry-time level. We argue conceptually that unemployment, rather than
-  shifts in employment, is the relevant margin for measuring the welfare costs of AI-driven labor market
-  disruptions. In a difference-in-differences design around the release of ChatGPT, unemployment in highly
-  exposed occupations increases by approximately 20 percent relative to less exposed occupations. The result
-  holds when we control for observable and unobservable shocks at the industry level. We decompose the rise in unemployment into changes
-  in the separation rate and the job-finding rate.
+  This paper studies the effect of generative AI on unemployment in Switzerland, where AI use at work is among
+  the highest in Europe and employment protection is relatively weak. We use administrative unemployment
+  insurance records, which track unemployment stocks and flows by detailed occupation and industry, and
+  compare occupations with different exposure to generative AI in an event-study design. After the release of
+  ChatGPT in November 2022, unemployment rose steadily in more exposed occupations relative to less exposed
+  ones. By October 2026, unemployment in occupations most exposed to generative AI had grown by about 44
+  percent more, relative to its 2022 level, than in an unexposed occupation. The increase is largest among
+  university-educated workers and in industries that adopted AI most widely after 2022. Almost two-thirds of
+  the increase reflects higher inflows into unemployment, and the remainder reflects lower outflows from
+  unemployment. We find no evidence that unemployment in unexposed occupations rose faster in industries that
+  adopted AI more widely. Allowing industry adoption of AI to affect unemployment in unexposed occupations,
+  generative AI accounts for 0.7 of the 1.5 percentage point rise in the unemployment rate of the industries
+  where we observe AI adoption, from 3.7 percent in 2022 to 5.2 percent in 2026. Overall, our results show
+  substantial and growing effects of generative AI on unemployment.
 </div>
 
 <p class="media-links"><strong>Media:</strong>
