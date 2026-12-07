@@ -364,7 +364,8 @@ const MAPS = {authors: () => BYKEY, journals: () => BYJ, topics: () => BYT};
 async function loadHome() {
   try {
     const ri = (await dbx('users/get_current_account', null)).root_info;
-    const h = ri['.tag'] === 'team' && ri.root_namespace_id !== ri.home_namespace_id ? ri.home_path || '' : '';
+    // team space: root and home namespaces differ (.tag can be "user" even then, e.g. CREST)
+    const h = ri.home_path && ri.root_namespace_id !== ri.home_namespace_id ? ri.home_path : '';
     const changed = h !== HOME;
     HOME = h; store.set('lib-home', h);
     if (changed && LIB) applyRoute(false);   // redraw the PDF links
