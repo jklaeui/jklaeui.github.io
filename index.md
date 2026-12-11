@@ -57,6 +57,30 @@ Labor Economics (June 2023)</em></span></p>
 
 <p class="media-links"><strong>Media:</strong> <a href="https://www.rfberlin.com/research-insights/why-firms-hesitate-to-hire-occupation-switchers/" target="_blank">RFBerlin Research Insights</a></p>
 
+<h4>Generative AI and unemployment</h4>
+<p class="paper-meta">with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler; <strong>New draft out (Dec 2026)</strong></p>
+
+<p><button class="show-button" onclick="toggleAbstract('abstract_genai')">Show abstract</button>
+<a href="/download/DEKMS_genai_unemployment.pdf" target="_blank"><button class="show-button">PDF (latest version)</button></a></p>
+<div id="abstract_genai" class="abstract">
+  This paper studies the effect of GenAI on unemployment in Switzerland, where workplace AI use is among the
+  highest in Europe and employment protection is weak. Using unemployment insurance records on unemployment
+  stocks and flows by detailed occupation and industry, we compare occupations with different GenAI exposure
+  within the same industry in an event-study design. Between ChatGPT's release in November 2022 and October
+  2026, unemployment in occupations at the 90th percentile of exposure rose 44 percent more than in those at
+  the 10th percentile. The effects appear broadly across age and experience groups, and are largest among
+  university-educated workers and in industries that adopted AI most widely. Two-thirds of the increase
+  reflects higher inflows into unemployment, and the rest lower outflows. Because cross-occupation comparisons
+  identify only relative effects, we use industry variation in AI adoption to estimate the effect on unexposed
+  occupations: their unemployment rose no faster&nbsp;&mdash; if anything, slightly more slowly&nbsp;&mdash; in
+  high-adoption industries. Assuming no effect in non-adopting industries, GenAI raised the unemployment rate
+  by 0.8 percentage points, accounting for more than half of the observed increase in private-sector
+  unemployment, with little sign of leveling off.
+</div>
+
+<p class="media-links"><strong>Media:</strong>
+<a href="https://www.srf.ch/news/srf-news-chats/q-a-zu-ki-ki-im-arbeitsalltag-antworten-auf-ihre-fragen" target="_blank">SRF News Q&amp;A: KI im Arbeitsalltag</a></p>
+
 <h4>Job Search and Employer Market Power</h4>
 <p class="paper-meta">with I. Bassier, A. Manning<br>
 <span class="presentation-info"><em>Presented at IZA Workshop: Matching Workers and Jobs Online (Sep 2025)</em></span></p>
@@ -79,28 +103,6 @@ Labor Economics (June 2023)</em></span></p>
   markdown formula combines the wage elasticity of applications with a modified version of popularly used
   measures of concentration ratios based on the `consideration set' of clicked vacancies.
 </div>
-
-<h4>Generative AI and unemployment</h4>
-<p class="paper-meta">with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler</p>
-
-<p><button class="show-button" onclick="toggleAbstract('abstract_genai')">Show abstract</button></p>
-<div id="abstract_genai" class="abstract">
-  This paper studies the effect of GenAI on unemployment in Switzerland, where workplace AI use is among the
-  highest in Europe and employment protection is weak. Using unemployment insurance records on unemployment
-  stocks and flows by detailed occupation and industry, we compare occupations with different GenAI exposure
-  in an event-study design. Following ChatGPT's release, unemployment in the most exposed occupations grew 44
-  percent more by October 2026, relative to 2022, than in unexposed occupations. The effects appear broadly
-  across occupations and age groups and are largest among university-educated workers and in industries that
-  adopted AI most widely. Two-thirds of the increase reflects higher inflows into unemployment, and the rest
-  lower outflows. Because cross-occupation comparisons identify only relative effects, we use industry
-  variation in AI adoption to estimate the effect on unexposed occupations: their unemployment rose no
-  faster&nbsp;&mdash; if anything, slightly more slowly&nbsp;&mdash; in high-adoption industries. Accounting
-  for this, GenAI raised the unemployment rate by 0.7 percentage points, about half of the observed increase
-  in private-sector unemployment, with little sign of leveling off.
-</div>
-
-<p class="media-links"><strong>Media:</strong>
-<a href="https://www.srf.ch/news/srf-news-chats/q-a-zu-ki-ki-im-arbeitsalltag-antworten-auf-ihre-fragen" target="_blank">SRF News Q&amp;A: KI im Arbeitsalltag</a></p>
 
 <h4>Can technology free time? Experimental evidence from an AI chatbot helping caseworkers solve employers'
 hiring difficulties</h4>
