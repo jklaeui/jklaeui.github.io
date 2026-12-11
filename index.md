@@ -2,6 +2,13 @@
 <div id="research"></div>
 
 <!-- ============================= -->
+<h3 class="subsection">News</h3>
+
+<p><strong>Dec 2026:</strong> New draft out:
+<a href="/download/DEKMS_genai_unemployment.pdf" target="_blank">Generative AI and Unemployment</a>
+(with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler)</p>
+
+<!-- ============================= -->
 <h3 class="subsection">Working papers and advanced projects</h3>
 
 <h4>When to Broaden, When to Focus: Job Search and Market Tightness</h4>
@@ -58,7 +65,7 @@ Labor Economics (June 2023)</em></span></p>
 <p class="media-links"><strong>Media:</strong> <a href="https://www.rfberlin.com/research-insights/why-firms-hesitate-to-hire-occupation-switchers/" target="_blank">RFBerlin Research Insights</a></p>
 
 <h4>Generative AI and unemployment</h4>
-<p class="paper-meta">with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler; <strong>New draft out (Dec 2026)</strong></p>
+<p class="paper-meta">with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler</p>
 
 <p><button class="show-button" onclick="toggleAbstract('abstract_genai')">Show abstract</button>
 <a href="/download/DEKMS_genai_unemployment.pdf" target="_blank"><button class="show-button">PDF (latest version)</button></a></p>
