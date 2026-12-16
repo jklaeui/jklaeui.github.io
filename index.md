@@ -86,7 +86,18 @@ Labor Economics (June 2023)</em></span></p>
 </div>
 
 <p class="media-links"><strong>Media:</strong>
-<a href="https://www.srf.ch/news/srf-news-chats/q-a-zu-ki-ki-im-arbeitsalltag-antworten-auf-ihre-fragen" target="_blank">SRF News Q&amp;A: KI im Arbeitsalltag</a></p>
+<a href="https://www.srf.ch/news/srf-news-chats/q-a-zu-ki-ki-im-arbeitsalltag-antworten-auf-ihre-fragen" target="_blank">SRF News Q&amp;A: KI im Arbeitsalltag</a>;
+<a href="https://www.tagesanzeiger.ch/ai-studie-20000-zusaetzliche-arbeitslose-in-der-schweiz-837885467086" target="_blank">Tages-Anzeiger</a>;
+<a href="https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170" target="_blank">NZZ</a>;
+<a href="https://www.srf.ch/news/wirtschaft/studie-der-kof-stellenabbau-durch-ki-darum-ist-die-schweiz-frueh-betroffen" target="_blank">SRF</a>;
+<a href="https://www.rts.ch/info/economie/2026/article/ia-et-chomage-en-suisse-un-fort-impact-montre-une-etude-29448659.html" target="_blank">RTS</a>;
+<a href="https://www.fuw.ch/ai-und-arbeitslosigkeit-haelfte-des-anstiegs-wegen-ai-544929023197" target="_blank">Finanz und Wirtschaft</a>;
+<a href="https://www.20min.ch/fr/story/chatgpt-et-les-autres-l-ia-nous-a-deja-fait-perdre-20-000-emplois-depuis-2022-103685732" target="_blank">20 Minuten</a>;
+<a href="https://www.watson.ch/fr/economie/etude/202242079-l-ia-fait-grimper-le-chomage-en-suisse-et-ces-metiers-trinquent" target="_blank">watson</a>;
+<a href="https://www.swissinfo.ch/eng/future-of-work/study-ai-is-driving-up-unemployment-in-switzerland/92544490" target="_blank">swissinfo (Keystone-SDA)</a>;
+<a href="https://www.24heures.ch/chomage-20000-personnes-de-plus-sans-emploi-a-cause-de-lia-791696504015" target="_blank">24 heures</a>;
+<a href="https://www.blick.ch/fr/suisse/emploi-lia-generative-fait-gonfler-le-chomage-en-suisse/jgrxckb" target="_blank">Blick</a>;
+<a href="https://www.laregione.ch/svizzera/svizzera/1968707/disoccupati-ia-svizzera-aumento-studio-meta" target="_blank">laRegione</a></p>
 
 <h4>Job Search and Employer Market Power</h4>
 <p class="paper-meta">with I. Bassier, A. Manning<br>
