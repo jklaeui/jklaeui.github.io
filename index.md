@@ -4,9 +4,9 @@
 <!-- ============================= -->
 <h3 class="subsection">News</h3>
 
-<p><strong>Dec 2026:</strong> New draft out:
-<a href="/download/DEKMS_genai_unemployment.pdf" target="_blank">Generative AI and Unemployment</a>
-(with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler)</p>
+<p><strong>Dec 2026:</strong> New working paper out:
+<a href="https://cepr.org/publications/dp22300" target="_blank">Generative AI and Unemployment</a>,
+CEPR Discussion Paper 22300 (with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler)</p>
 
 <!-- ============================= -->
 <h3 class="subsection">Working papers and advanced projects</h3>
@@ -64,11 +64,12 @@ Labor Economics (June 2023)</em></span></p>
 
 <p class="media-links"><strong>Media:</strong> <a href="https://www.rfberlin.com/research-insights/why-firms-hesitate-to-hire-occupation-switchers/" target="_blank">RFBerlin Research Insights</a></p>
 
-<h4>Generative AI and unemployment</h4>
+<h4>Generative AI and Unemployment</h4>
 <p class="paper-meta">with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler</p>
 
 <p><button class="show-button" onclick="toggleAbstract('abstract_genai')">Show abstract</button>
-<a href="/download/DEKMS_genai_unemployment.pdf" target="_blank"><button class="show-button">PDF (latest version)</button></a></p>
+<a href="/download/DEKMS_genai_unemployment.pdf" target="_blank"><button class="show-button">PDF (latest version)</button></a>
+<a href="https://cepr.org/publications/dp22300" target="_blank"><button class="show-button">CEPR Discussion Paper</button></a></p>
 <div id="abstract_genai" class="abstract">
   This paper studies the effect of GenAI on unemployment in Switzerland, where workplace AI use is among the
   highest in Europe and employment protection is weak. Using unemployment insurance records on unemployment
