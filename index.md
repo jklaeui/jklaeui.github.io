@@ -6,7 +6,7 @@
 
 <p><strong>Dec 2026:</strong> New working paper out:
 <a href="https://docs.iza.org/dp19192.pdf" target="_blank">Generative AI and Unemployment</a>,
-IZA Discussion Paper 19192 (with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler)</p>
+IZA Discussion Paper (with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler)</p>
 
 <!-- ============================= -->
 <h3 class="subsection">Working papers and advanced projects</h3>
