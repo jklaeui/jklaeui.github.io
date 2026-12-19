@@ -5,8 +5,8 @@
 <h3 class="subsection">News</h3>
 
 <p><strong>Dec 2026:</strong> New working paper out:
-<a href="https://cepr.org/publications/dp22300" target="_blank">Generative AI and Unemployment</a>,
-CEPR Discussion Paper 22300 (with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler)</p>
+<a href="https://docs.iza.org/dp19192.pdf" target="_blank">Generative AI and Unemployment</a>,
+IZA Discussion Paper 19192 (with D. Dorn, G. Etingin-Frati, A. I. Mueller, M. Siegenthaler)</p>
 
 <!-- ============================= -->
 <h3 class="subsection">Working papers and advanced projects</h3>
@@ -69,7 +69,7 @@ Labor Economics (June 2023)</em></span></p>
 
 <p><button class="show-button" onclick="toggleAbstract('abstract_genai')">Show abstract</button>
 <a href="/download/DEKMS_genai_unemployment.pdf" target="_blank"><button class="show-button">PDF (latest version)</button></a>
-<a href="https://cepr.org/publications/dp22300" target="_blank"><button class="show-button">CEPR Discussion Paper</button></a></p>
+<a href="https://docs.iza.org/dp19192.pdf" target="_blank"><button class="show-button">IZA Discussion Paper</button></a></p>
 <div id="abstract_genai" class="abstract">
   This paper studies the effect of GenAI on unemployment in Switzerland, where workplace AI use is among the
   highest in Europe and employment protection is weak. Using unemployment insurance records on unemployment
